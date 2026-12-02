@@ -3,8 +3,6 @@
 An interactive, customizable holiday light display powered by an **Arduino UNO R3/R4**. Users can cycle through multiple lighting animations using a push-button switch and dynamically control the animation speed using a potentiometer.
 
 
-Circuit Schematic Diagram
-
                        +-----------------------+
                        |    Arduino UNO R3     |
                        |                       |
@@ -22,7 +20,6 @@ Circuit Schematic Diagram
                |       |                       |                   |
    GND Rail ---+       |                    D7 +-------------------+---> [ 10kΩ ] ---> GND Rail
                        +-----------------------+
-
 
 
 
