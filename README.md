@@ -2,6 +2,31 @@
 
 An interactive, customizable holiday light display powered by an **Arduino UNO R3/R4**. Users can cycle through multiple lighting animations using a push-button switch and dynamically control the animation speed using a potentiometer.
 
+
+Circuit Schematic Diagram
+
+                       +-----------------------+
+                       |    Arduino UNO R3     |
+                       |                       |
+   +5V Rail <----------+ 5V                D13 +---> [ 220Ω ] ---> (|>| Red LED    ) ---+
+                       |                       |                                        |
+   GND Rail <----------+ GND               D12 +---> [ 220Ω ] ---> (|>| Green LED  ) ---+
+                       |                       |                                        |
+                       |                    D8 +---> [ 220Ω ] ---> (|>| Blue LED   ) ---+---> GND Rail
+                       |                       |                                        |
+                       |                    D4 +---> [ 220Ω ] ---> (|>| Yellow LED ) ---+
+                       |                       |
+   +5V Rail ---+       |                       |       +5V Rail ---+
+               |       |                       |                   |
+            [ POT ]<---+ A0                    |                [ _/_ ] (Push Button)
+               |       |                       |                   |
+   GND Rail ---+       |                    D7 +-------------------+---> [ 10kΩ ] ---> GND Rail
+                       +-----------------------+
+
+
+
+
+
 ---
 
 ## 📋 Features & Project Criteria
