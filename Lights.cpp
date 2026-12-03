@@ -1,9 +1,9 @@
 // Holiday Light Controller - Lesson 5
 
 // Pin definitions (update if you use different pins)
-const int ledPins[] = {13, 12, 8, 7};
-const int numLeds = 4;
-const int buttonPin = 7;
+const int ledPins[] = {3, 6, 9, 5, 10};
+const int numLeds = 5;
+const int buttonPin = 2;
 const int potPin = A0;
 
 // State & timing variables
