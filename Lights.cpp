@@ -34,23 +34,21 @@ void loop() {
   }
   lastButtonState = buttonState;
 
-  // 2. Read potentiometer (0 - 1023) and map to delay (50 ms - 600 ms)
   int potValue = analogRead(potPin);
   int stepDelay = map(potValue, 0, 1023, 50, 600);
 
-  // 3. Run light pattern when enough time has passed
   if (millis() - lastStepTime >= (unsigned long)stepDelay) {
     lastStepTime = millis();
 
     if (mode == 0) {
-      // Mode 0: Sequential chase pattern
+      
       for (int i = 0; i < numLeds; i++) {
         digitalWrite(ledPins[i], (i == stepIndex) ? HIGH : LOW);
       }
       stepIndex = (stepIndex + 1) % numLeds;
 
     } else if (mode == 1) {
-      // Mode 1: Alternating even/odd LEDs
+      
       toggleState = !toggleState;
       for (int i = 0; i < numLeds; i++) {
         if (i % 2 == 0) {
@@ -61,7 +59,7 @@ void loop() {
       }
 
     } else if (mode == 2) {
-      // Mode 2: All LEDs on
+      
       for (int i = 0; i < numLeds; i++) {
         digitalWrite(ledPins[i], HIGH);
       }
